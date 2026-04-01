@@ -1,0 +1,15 @@
+export const colors = {
+  background: '#121212',
+  surface: '#1E1E1E',
+  surfaceLight: '#282828',
+  primary: '#1DB954',
+  primaryDark: '#1AA34A',
+  textPrimary: '#FFFFFF',
+  textSecondary: '#B3B3B3',
+  textMuted: '#727272',
+  error: '#E74C3C',
+  transparent: 'transparent',
+  overlay: 'rgba(0, 0, 0, 0.5)',
+  seekBarBackground: '#535353',
+  miniPlayerBorder: '#333333',
+};
